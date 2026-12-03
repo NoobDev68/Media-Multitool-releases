@@ -1,7 +1,7 @@
 # Media Multitool
 
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%2F11-0078D4?logo=windows&logoColor=white)
-![Version 1.0.1](https://img.shields.io/badge/version-1.0.1-blue)
+![Version 1.0.2](https://img.shields.io/badge/version-1.0.2-blue)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![Portable](https://img.shields.io/badge/portable-no%20install-brightgreen)
 
@@ -24,8 +24,9 @@
   (1080p, 720p, только аудио), целые плейлисты и диапазон элементов, отдельная
   папка под плейлист и нумерация файлов.
 - **OCR и перевод** — распознавание русского и английского текста с картинки
-  или из буфера обмена. Результат можно скопировать и перевести RU ↔ EN прямо
-  в окне, без сторонних сервисов.
+  или из буфера обмена. Мелкий приглушённый текст на скриншотах дочитывается
+  по увеличенному фрагменту. Результат можно скопировать и перевести RU ↔ EN
+  прямо в окне, без сторонних сервисов.
 - **Конвертер** — PDF → DOCX, PDF → PNG постранично, изображения → PDF,
   объединение и разбиение PDF, видео и аудио (перекодирование и remux).
 - **Обои** — WallpapersCraft и Wallhaven: категория, разрешение, диапазон
@@ -56,7 +57,7 @@
 **Контрольная сумма** (SHA256):
 
 ```
-e3501713fa959ca328c6cc6bb883b77424dd297f789ef82f97876813a7b9e2c5
+dfea73ac3cfbc149dc50bbe61c63ad95c249bbeb16500008f4691be3ef36c331
 ```
 
 Проверка в PowerShell:
@@ -64,6 +65,20 @@ e3501713fa959ca328c6cc6bb883b77424dd297f789ef82f97876813a7b9e2c5
 ```powershell
 certutil -hashfile "Media.Multitool.Portable.zip" SHA256
 ```
+
+## Скриншоты
+
+**OCR и перевод**
+
+![OCR и перевод](docs/screenshot-ocr.png)
+
+**Конвертер**
+
+![Конвертер](docs/screenshot-converter.png)
+
+**Скачивание обоев**
+
+![Скачивание обоев](docs/screenshot-wallpapers.png)
 
 ## Требования
 
